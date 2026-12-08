@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="ledgerleaf">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/ledgerleaf-billing/dist/ledgerleaf.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
